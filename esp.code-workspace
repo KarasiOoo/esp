@@ -1,0 +1,45 @@
+{
+  "folders": [
+    {
+      "name": "esp (root)",
+      "path": "."
+    },
+    {
+      "name": "C — esp32-wroom",
+      "path": "C/esp32-wroom"
+    },
+    {
+      "name": "C — esp32-s",
+      "path": "C/esp32-s"
+    },
+    {
+      "name": "C — esp8266",
+      "path": "C/esp8266"
+    },
+    {
+      "name": "Micropython — esp32-wroom",
+      "path": "Micropython/esp32-wroom"
+    },
+    {
+      "name": "Micropython — esp32-s",
+      "path": "Micropython/esp32-s"
+    },
+    {
+      "name": "Micropython — esp8266",
+      "path": "Micropython/esp8266"
+    }
+  ],
+  "settings": {
+    "idf.espIdfPath": "${env:HOME}/esp/v5.4.1/esp-idf",
+    "idf.toolsPath": "${env:HOME}/.espressif",
+    "files.exclude": {
+      "**/build": true,
+      "**/managed_components": true
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "espressif.esp-idf-extension"
+    ]
+  }
+}

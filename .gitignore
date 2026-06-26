@@ -1,0 +1,38 @@
+# Python / MicroPython
+__pycache__/
+*.pyc
+*.pyo
+.mpyy
+
+# MicroPython — nie commituj firmware .bin/.uf2 (pobieraj z micropython.org)
+# Pliki .py projektów commituj normalnie.
+
+# ESP-IDF — build i cache (per projekt)
+**/build/
+sdkconfig
+sdkconfig.old
+*.map
+
+# Component Manager — commituj idf_component.yml i dependencies.lock;
+# managed_components regeneruje się przez idf.py build
+**/managed_components/
+
+# SDK i toolchain — poza repozytorium (~/esp/, ~/.espressif/)
+esp-idf/
+.espressif/
+
+# Flash / debug artefakty
+*.elf
+*.flash.bin
+*.bootloader.bin
+*.partition.bin
+*.merged.bin
+
+# IDE (ustawienia workspace commitujemy w .vscode/)
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Logi instalacji lokalnej
+eim-install.log
